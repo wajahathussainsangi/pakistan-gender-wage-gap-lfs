@@ -1,0 +1,2 @@
+wave,population,target,features,split,train_n,test_n,r2,mae_log_wage,causal_or_forecast
+2018-19,formal paid workers in supplied cleaned sample,log monthly earnings (PKR),"gender, province, region, education_level, age_bracket, broad_industry, weekly_hours",random 80/20; random_state=42,13144,3286,0.433024909998577,0.3574622394384198,False
